@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+if(NOT TARGET livox_msg::livox_msg)
+    include("${CMAKE_CURRENT_LIST_DIR}/livox_msg-targets.cmake")
+endif()
+
+check_required_components(livox_msg)
