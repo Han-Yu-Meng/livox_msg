@@ -3,7 +3,7 @@
 #include <memory>
 #include <cstdint>
 
-namespace livox_ros_driver2 {
+namespace livox_driver2 {
 namespace msg {
 
 struct CustomPoint {
@@ -21,4 +21,4 @@ struct CustomPoint {
 };
 
 } // namespace msg
-} // namespace livox_ros_driver2
+} // namespace livox_driver2

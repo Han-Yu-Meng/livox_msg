@@ -6,9 +6,9 @@
 #include <cstdint>
 
 #include <std_msgs/msg/header.hpp>
-#include "livox_ros_driver2/msg/custom_point.hpp"
+#include "livox_driver2/msg/custom_point.hpp"
 
-namespace livox_ros_driver2 {
+namespace livox_driver2 {
 namespace msg {
 
 struct CustomMsg {
@@ -26,4 +26,4 @@ struct CustomMsg {
 };
 
 } // namespace msg
-} // namespace livox_ros_driver2
+} // namespace livox_driver2
